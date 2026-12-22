@@ -118,7 +118,7 @@ CRED = [
 
 import time as _t
 
-MACS = [bytes.fromhex("04E8B9DF36D5"),   # 本机 WLAN（设备看到的源 MAC）
+MACS = [bytes.fromhex("001122334455"),   # 改成你本机网卡 MAC（设备看到的源 MAC）
         bytes.fromhex("000729553557")]   # 历史公认 MAC
 
 def full_run(mac):

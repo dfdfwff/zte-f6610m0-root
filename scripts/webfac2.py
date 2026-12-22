@@ -44,7 +44,7 @@ def post(path, body):
     except (http.client.RemoteDisconnected, ConnectionError, OSError):
         return b"", 200
 
-MAC = bytes.fromhex("04E8B9DF36D5")
+MAC = bytes.fromhex("001122334455")  # 改成你本机网卡 MAC
 key = b""
 def post_entry(plain): return post("/webFacEntry", ecb_encrypt(plain, key))
 

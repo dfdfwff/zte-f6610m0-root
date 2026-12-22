@@ -1,7 +1,7 @@
 # 中兴 ZXHN F6610M0（北京移动）完全夺权手册
 
 从运营商哑管道到完整 root 的所有路径、协议细节、实测命令与踩坑记录。
-实机验证：2026-12-23，固件 V2.2.0P1T11，SN F00C51-ZTEGDE331372。
+实机验证：2026-12-23，固件 V2.2.0P1T11，SN F00C51-ZTEGDE****（ZTE OUI F00C51）。
 
 主要参考：恩山帖《中兴Telnet无超密模式的实现》
 <https://www.right.com.cn/forum/forum.php?mod=viewthread&tid=8491452>
@@ -34,7 +34,7 @@ TR-069 已断根（Tr069Enable=0），北京移动 RMS 永久失联。
 - 配置 DB：cspd 共享内存为真身，`/userconfig/cfg/db_user_cfg.xml` 为落盘密文
   （ZTE 私有加密，35272 字节，nXkzj3E4cd1artzH 全模式试不出，非必需）
 - `/proc/*/mem` 全系统 EIO 读不了（定制内核坑），内存取证死路，别碰
-- 自身 MAC 前缀 f0:0c:51（WAN 口 f0:0c:51:45:03:10 / :11）
+- 自身 MAC 前缀 f0:0c:51（ZTE OUI），WAN 口 f0:0c:51:xx:xx:xx / :xx
 
 ---
 
